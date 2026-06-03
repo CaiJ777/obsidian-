@@ -1,0 +1,85 @@
+{
+  "obsidian": {
+    "vault_path": "/Users/apple/Documents/ObsidianVault",
+    "base_folder": "抖音知识库"
+  },
+  "douyin": {
+    "cookie_file": "secrets/douyin_cookies.txt",
+    "favorites_command": [
+      "python3",
+      "scripts/export_douyin_favorites.py",
+      "--cookie-file",
+      "secrets/douyin_cookies.txt",
+      "--max-count",
+      "1"
+    ],
+    "media_command": [
+      "python3",
+      "scripts/download_douyin_media.py"
+    ],
+    "input_file": null
+  },
+  "asr": {
+    "provider": "aliyun_bailian",
+    "api_key_env": "ALIYUN_API_KEY",
+    "model": "paraformer-v2",
+    "language_hints": ["zh"],
+    "poll_interval_seconds": 5,
+    "timeout_seconds": 900
+  },
+  "summarizer": {
+    "provider": "doubao_manual",
+    "allow_title_fallback": true
+  },
+  "doubao": {
+    "pending_dir": "state/doubao_pending",
+    "prompt_dir": "tmp/doubao_prompts"
+  },
+  "taxonomy": {
+    "default_category": "未分类",
+    "categories": {
+      "AI": {
+        "folder": "AI",
+        "tags": ["AI"],
+        "keywords": ["AI", "人工智能", "大模型", "ChatGPT", "Agent"]
+      },
+      "产品": {
+        "folder": "产品思维",
+        "tags": ["产品"],
+        "keywords": ["产品", "用户", "需求", "增长"]
+      },
+      "效率": {
+        "folder": "效率工具",
+        "tags": ["效率"],
+        "keywords": ["效率", "工具", "自动化", "Obsidian", "Notion"]
+      },
+      "个人成长": {
+        "folder": "个人成长",
+        "tags": ["个人成长", "认知"],
+        "keywords": ["个人成长", "正能量", "主体性", "思维", "情绪", "平静", "进步", "认知"]
+      },
+      "老陌": {
+        "folder": "老陌",
+        "tags": ["老陌", "商业认知", "个人成长"],
+        "keywords": ["老陌", "内功", "能量", "势能", "心法", "赚钱", "商业认知"]
+      },
+      "未分类": {
+        "folder": "未分类",
+        "tags": ["未分类"],
+        "keywords": []
+      }
+    }
+  },
+  "retention": {
+    "keep_media": false,
+    "tmp_dir": "tmp"
+  },
+  "state": {
+    "processed_file": "state/processed.json",
+    "failures_file": "state/failures.json"
+  },
+  "logging": {
+    "file": "logs/run.log"
+  },
+  "failure_policy": "record_and_skip"
+}

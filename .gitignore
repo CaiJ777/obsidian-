@@ -1,0 +1,16 @@
+.DS_Store
+.env
+config.yaml
+agent_memory/
+secrets/*
+!secrets/.gitkeep
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+logs/*.log
+state/*.json
+tmp/
+!state/.gitkeep
+!logs/.gitkeep

@@ -1,5 +1,6 @@
 .DS_Store
 .env
+.gh-config/
 config.yaml
 agent_memory/
 secrets/*
